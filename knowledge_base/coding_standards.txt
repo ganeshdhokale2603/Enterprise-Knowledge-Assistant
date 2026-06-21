@@ -1,0 +1,29 @@
+SOFTWARE DEVELOPMENT CODING STANDARDS
+
+Purpose:
+To ensure maintainable, secure, and high-quality software development practices.
+
+Source Control:
+- All projects must use Git for version control.
+- Git Flow branching strategy must be followed.
+
+Code Reviews:
+- Every pull request requires at least one peer review.
+- Critical production changes require approval from a Technical Lead.
+
+Frontend Development:
+- Angular applications should use standalone components.
+- TypeScript strict mode must be enabled.
+- ESLint rules must be enforced.
+
+Backend Development:
+- APIs must follow RESTful design principles.
+- Proper exception handling and logging are mandatory.
+
+Security:
+- Secrets must never be hardcoded.
+- All sensitive credentials must be stored securely.
+
+Testing:
+- Unit tests are mandatory for new features.
+- Minimum code coverage target is 80%.

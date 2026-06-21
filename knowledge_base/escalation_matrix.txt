@@ -1,0 +1,37 @@
+INCIDENT ESCALATION MATRIX
+
+Purpose:
+Defines escalation procedures for operational incidents.
+
+Priority Levels:
+
+P1 - Critical:
+- Complete service outage.
+- Business impact is severe.
+- Escalate within 30 minutes.
+
+P2 - High:
+- Major functionality affected.
+- Significant user impact.
+- Escalate within 1 hour.
+
+P3 - Medium:
+- Partial functionality affected.
+- Limited business impact.
+
+Escalation Hierarchy:
+
+Level 1 Support:
+- Initial incident triage.
+
+Level 2 Technical Lead:
+- Advanced troubleshooting.
+
+Level 3 Engineering Manager:
+- Major incident ownership.
+
+Level 4 Director of Engineering:
+- Executive escalation for business-critical incidents.
+
+Communication:
+Incident updates must be provided every 30 minutes for P1 incidents.

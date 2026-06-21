@@ -1,0 +1,28 @@
+IT SUPPORT GUIDE
+
+Password Reset:
+- Password resets can be performed through the Employee Self-Service Portal.
+- Users must complete multi-factor authentication.
+
+VPN Issues:
+- Verify internet connectivity.
+- Restart VPN client.
+- Contact IT Helpdesk if issue persists.
+
+Laptop Issues:
+- Restart the device.
+- Ensure operating system updates are installed.
+- Raise a support ticket if the issue remains unresolved.
+
+Email Support:
+- Outlook issues should be reported to the Messaging Team.
+- Attach screenshots whenever possible.
+
+Support Channels:
+- IT Helpdesk Portal
+- Service Desk Hotline
+- support@company.com
+
+Support Hours:
+Monday to Friday
+9:00 AM to 6:00 PM

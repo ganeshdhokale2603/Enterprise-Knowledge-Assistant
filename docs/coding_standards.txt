@@ -1,0 +1,9 @@
+Coding Standards
+
+Angular applications must use standalone components.
+
+Follow ESLint standards.
+
+Use Git Flow branching strategy.
+
+Code reviews are mandatory before merge.
